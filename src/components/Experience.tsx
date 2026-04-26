@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import SectionHeader from './SectionHeader';
-import { Briefcase, Calendar, MapPin } from 'lucide-react';
+import { Calendar, MapPin } from 'lucide-react';
 
 const Experience = () => {
   const experiences = [
@@ -9,7 +9,7 @@ const Experience = () => {
       title: 'Intern (Software Quality Assurance & Development)',
       company: 'Phoenixopia',
       location: 'Addis Ababa, Ethiopia',
-      period: '10/2025 – 01/2026',
+      period: '10/2025 - 01/2026',
       description: 'Four-month internship focused on software quality assurance and exposure to full-stack development.',
       responsibilities: [
         'Conducted manual, functional, regression, and usability testing for production-level web and mobile applications.',
@@ -18,6 +18,26 @@ const Experience = () => {
         'Gained hands-on exposure to modern development frameworks and workflows.',
         'Contributed to the development and testing of a microservice-based authentication system.',
         'Collaborated closely with developers, testers, and project managers.'
+      ]
+    },
+    {
+      title: 'Laravel Developer (Optimization, Database Design & UI Integration Specialist)',
+      company: 'Omishtu JTS',
+      companyUrl: 'https://www.linkedin.com/company/omishtu-jts/',
+      location: 'Ethiopia',
+      period: '2025',
+      description:
+        'Specialized in Laravel development with a strong focus on performance optimization, efficient database design, and seamless UI integration.',
+      responsibilities: [
+        'Applied caching strategies such as route, config, view, and query caching with Redis or Memcached to reduce load times and server overhead.',
+        'Eliminated N+1 query issues using eager loading, selective column retrieval, and indexing on frequently queried fields.',
+        'Used queues for heavy background tasks, Laravel Octane for high-throughput serving, and asset optimization with Vite bundling, image compression, and minification.',
+        'Upgraded to the latest PHP and Laravel versions while optimizing Composer autoloading for faster boot times.',
+        'Designed normalized, performant schemas with proper relationships, foreign keys, timestamps, and soft deletes.',
+        'Created efficient migrations with indexes, unique constraints, and appropriate data types to ensure integrity and reduce redundancy.',
+        'Integrated modern frontends with Laravel using Inertia.js or Livewire for dynamic, SPA-like experiences.',
+        'Built responsive and accessible UIs with Tailwind CSS and component libraries such as shadcn/ui or Flux.',
+        'Handled state management, authentication with Sanctum or Passport, and real-time features where required.'
       ]
     }
   ];
@@ -47,7 +67,18 @@ const Experience = () => {
                 <div className="flex flex-wrap justify-between items-start gap-4 mb-4">
                   <div>
                     <h3 className="text-xl font-bold text-slate-900">{exp.title}</h3>
-                    <p className="text-blue-600 font-semibold">{exp.company}</p>
+                    {exp.companyUrl ? (
+                      <a
+                        href={exp.companyUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-blue-600 font-semibold hover:underline"
+                      >
+                        {exp.company}
+                      </a>
+                    ) : (
+                      <p className="text-blue-600 font-semibold">{exp.company}</p>
+                    )}
                   </div>
                   <div className="space-y-1 text-sm text-slate-500">
                     <div className="flex items-center gap-2">

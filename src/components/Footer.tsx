@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, Linkedin, Mail, Heart } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -12,9 +12,7 @@ const Footer = () => {
             <div className="text-2xl font-bold tracking-tight text-slate-900 mb-2">
               YB<span className="text-blue-600">.</span>
             </div>
-            <p className="text-slate-500 text-sm max-w-xs">
-              Computer Engineering Student & Aspiring Software Engineer.
-            </p>
+            <p className="text-slate-500 text-sm max-w-xs">Computer Engineering Student.</p>
           </div>
 
           <div className="flex space-x-6">
@@ -31,12 +29,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-12 pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-slate-400 text-sm">
-            © {currentYear} Yosef Birhanu. All rights reserved.
-          </p>
-          <p className="text-slate-400 text-sm flex items-center gap-1">
-            Built with <Heart size={14} className="text-red-500 fill-red-500" /> using React & Tailwind
-          </p>
+          <p className="text-slate-400 text-sm">© {currentYear} Yosef Birhanu. All rights reserved.</p>
         </div>
       </div>
     </footer>

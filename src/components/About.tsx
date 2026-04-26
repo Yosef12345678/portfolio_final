@@ -70,7 +70,7 @@ const About = () => {
               </ul>
               <div className="pt-4">
                  <p className="italic text-slate-500 text-sm">
-                  "Currently pursuing my degree and looking for opportunities to grow as a Software Engineer."
+                  "Currently pursuing my degree and looking for opportunities to grow in computer engineering."
                  </p>
               </div>
             </div>
