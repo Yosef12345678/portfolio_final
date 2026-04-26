@@ -1,4 +1,4 @@
-.env.local
+.env
 .env.*.local
 dist/
 node_modules/

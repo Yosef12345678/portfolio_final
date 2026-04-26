@@ -21,7 +21,7 @@ const Contact = () => {
       const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
       if (!serviceId || !templateId || !publicKey) {
-        toast.error('Email setup is missing. Add your EmailJS keys in .env.local.');
+        toast.error('Email setup is missing. Add your EmailJS keys in .env.');
         return;
       }
 
