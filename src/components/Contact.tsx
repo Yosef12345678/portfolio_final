@@ -9,6 +9,21 @@ const Contact = () => {
   const formRef = useRef<HTMLFormElement>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
+  const getErrorMessage = (error: unknown) => {
+    if (error instanceof Error) return error.message;
+    if (typeof error === 'string') return error;
+    if (error && typeof error === 'object') {
+      const maybeMessage = (error as { text?: unknown; message?: unknown }).message ?? (error as { text?: unknown }).text;
+      if (typeof maybeMessage === 'string' && maybeMessage.trim()) return maybeMessage;
+      try {
+        return JSON.stringify(error);
+      } catch {
+        return 'Unknown error';
+      }
+    }
+    return 'Unknown error';
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formRef.current) return;
@@ -40,7 +55,7 @@ const Contact = () => {
       formRef.current.reset();
     } catch (error) {
       console.error('Email Error:', error);
-      toast.error('Failed to send message. Please try again later.');
+      toast.error(`Failed to send message: ${getErrorMessage(error)}`);
     } finally {
       setIsSubmitting(false);
     }

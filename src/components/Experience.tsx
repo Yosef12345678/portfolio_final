@@ -6,6 +6,20 @@ import { Calendar, MapPin } from 'lucide-react';
 const Experience = () => {
   const experiences = [
     {
+      title: 'Intern (Junior Software Engineer)',
+      company: 'Phoenixopia',
+      location: 'Addis Ababa, Ethiopia',
+      period: 'July 2025 - Jan 2026',
+      description:
+        'Worked as a Systems Developer and Tester, contributing to the development and testing of a full-stack microservices-based authentication system and other enterprise systems.',
+      responsibilities: [
+        'Supported development and testing across a full-stack microservices-based authentication system.',
+        'Contributed as both a Systems Developer and Tester on enterprise software solutions.',
+        'Worked on improving reliability, functionality, and integration across system components.',
+        'Collaborated with the team to help deliver production-focused features and fixes.',
+      ],
+    },
+    {
       title: 'Laravel Developer (Optimization, Database Design & UI Integration Specialist)',
       company: 'Omishtu JTS',
       companyUrl: 'https://www.linkedin.com/company/omishtu-jts/',
