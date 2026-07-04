@@ -12,7 +12,7 @@ const Footer = () => {
             <div className="text-2xl font-bold tracking-tight text-slate-900 mb-2">
               YB<span className="text-blue-600">.</span>
             </div>
-            <p className="text-slate-500 text-sm max-w-xs">Computer Engineering Student.</p>
+            <p className="text-slate-500 text-sm max-w-xs">Electrical & Computer Engineer | Full-Stack Developer.</p>
           </div>
 
           <div className="flex space-x-6">

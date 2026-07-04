@@ -15,28 +15,33 @@ const About = () => {
           >
             <SectionHeader
               title="About Me"
-              subtitle="A dedicated student with a blend of engineering logic and software creativity."
+              subtitle="An engineer who connects hardware thinking with modern software development."
             />
             <div className="space-y-6 text-slate-600 leading-relaxed text-lg">
               <p>
-                I am a BSc student in Electrical and Computer Engineering at Addis Ababa University, graduating in 2026. My journey in technology is driven by a curiosity for how complex systems work together to solve real-world problems.
+                I am Yosef Birhanu, an Electrical and Computer Engineering graduate from Addis Ababa University,
+                where I completed my BSc from 03/2022 to 07/2026 with Great Distinction in the Computer Engineering stream.
+                My work sits at the intersection of software engineering, embedded systems, and practical problem solving.
               </p>
               <p>
-                During my four-month internship at Phoenixopia, I gained invaluable experience in Software Quality Assurance and full-stack development. I contributed to testing production-level applications and worked on microservice-based authentication systems, which solidified my interest in scalable web technologies.
+                I enjoy building full-stack applications with technologies like Spring Boot, React, Node.js, React Native,
+                MySQL, and MongoDB, while also staying close to the hardware side through embedded systems, microcomputers,
+                and interfacing.
               </p>
               <p>
-                Whether it's developing a library management system or a 2D lunar lander game, I enjoy the challenge of learning new tools like Godot 4 and GDScript to bring ideas to life.
+                From smart transport systems to library software and game development in Godot 4, I like turning ideas
+                into useful and engaging products that solve real needs.
               </p>
             </div>
 
             <div className="mt-10 grid grid-cols-2 gap-6">
               <div className="p-4 bg-slate-50 rounded-xl border border-slate-100">
-                <h4 className="text-2xl font-bold text-blue-600">4+</h4>
-                <p className="text-slate-600 text-sm">Months Internship</p>
+                <h4 className="text-2xl font-bold text-blue-600">2026</h4>
+                <p className="text-slate-600 text-sm">Graduation Year</p>
               </div>
               <div className="p-4 bg-slate-50 rounded-xl border border-slate-100">
-                <h4 className="text-2xl font-bold text-blue-600">3+</h4>
-                <p className="text-slate-600 text-sm">Key Projects</p>
+                <h4 className="text-2xl font-bold text-blue-600">2</h4>
+                <p className="text-slate-600 text-sm">Languages</p>
               </div>
             </div>
           </motion.div>
@@ -70,7 +75,7 @@ const About = () => {
               </ul>
               <div className="pt-4">
                  <p className="italic text-slate-500 text-sm">
-                  "Currently pursuing my degree and looking for opportunities to grow in computer engineering."
+                  "I build with both engineering precision and developer curiosity, always aiming for useful, reliable products."
                  </p>
               </div>
             </div>

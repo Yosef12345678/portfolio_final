@@ -8,7 +8,7 @@ const Projects = () => {
     {
       name: 'Smart Transport Management System (STMS)',
       period: '01/2026 - 06/2026',
-      description: 'Technology-driven solution designed to improve the safety, efficiency, and reliability of school transportation. Enables real-time monitoring of student check-in/out and automates management processes.',
+      description: 'Technology-driven solution designed to improve the safety, efficiency, and reliability of school transportation. It supports real-time student check-in and check-out monitoring while automating transport management workflows.',
       image: '/stms-project.webp',
       tags: ['Safety', 'Management', 'Automation', 'Real-time Monitoring'],
       link: '#'
@@ -16,14 +16,14 @@ const Projects = () => {
     {
       name: 'Menkorakure (Moon Mishap)',
       period: '2025',
-      description: '2D lunar lander-style game developed using Godot 4. Focuses on realistic spaceship movement, precise landing mechanics, and physics-based motion with GDScript.',
+      description: 'A 2D lunar lander-style game developed with Godot 4 and GDScript. It focuses on smooth spaceship movement, precise landing mechanics, and physics-based motion.',
       image: '/lunar-lander-project.webp',
       tags: ['Godot 4', 'GDScript', 'Physics', 'Game Design'],
       link: '#'
     },
     {
       name: 'Library Management System (LMS)',
-      period: '10/2024 - 01/2024',
+      period: '10/2024 - 01/2025',
       description: 'Java-based desktop application designed to simplify the work of librarians. Tracks book availability and location within the library efficiently.',
       image: '/lms-project.webp',
       tags: ['Java', 'Desktop App', 'Database', 'Inventory'],
@@ -36,7 +36,7 @@ const Projects = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           title="Featured Projects"
-          subtitle="A selection of software and engineering projects I've worked on."
+          subtitle="A selection of software and engineering projects that reflect my interests and experience."
           centered
         />
 

@@ -6,40 +6,20 @@ import { Calendar, MapPin } from 'lucide-react';
 const Experience = () => {
   const experiences = [
     {
-      title: 'Intern (Software Quality Assurance & Development)',
-      company: 'Phoenixopia',
-      location: 'Addis Ababa, Ethiopia',
-      period: '10/2025 - 01/2026',
-      description: 'Four-month internship focused on software quality assurance and exposure to full-stack development.',
-      responsibilities: [
-        'Conducted manual, functional, regression, and usability testing for production-level web and mobile applications.',
-        'Identified, documented, and reported bugs systematically.',
-        'Performed cross-browser and cross-device compatibility testing.',
-        'Gained hands-on exposure to modern development frameworks and workflows.',
-        'Contributed to the development and testing of a microservice-based authentication system.',
-        'Collaborated closely with developers, testers, and project managers.'
-      ]
-    },
-    {
       title: 'Laravel Developer (Optimization, Database Design & UI Integration Specialist)',
       company: 'Omishtu JTS',
       companyUrl: 'https://www.linkedin.com/company/omishtu-jts/',
       location: 'Ethiopia',
-      period: '2025',
+      period: 'June 2024 - Oct 2024',
       description:
-        'Specialized in Laravel development with a strong focus on performance optimization, efficient database design, and seamless UI integration.',
+        'Focused on Laravel development with an emphasis on performance optimization, database design, and seamless UI integration.',
       responsibilities: [
-        'Applied caching strategies such as route, config, view, and query caching with Redis or Memcached to reduce load times and server overhead.',
-        'Eliminated N+1 query issues using eager loading, selective column retrieval, and indexing on frequently queried fields.',
-        'Used queues for heavy background tasks, Laravel Octane for high-throughput serving, and asset optimization with Vite bundling, image compression, and minification.',
-        'Upgraded to the latest PHP and Laravel versions while optimizing Composer autoloading for faster boot times.',
-        'Designed normalized, performant schemas with proper relationships, foreign keys, timestamps, and soft deletes.',
-        'Created efficient migrations with indexes, unique constraints, and appropriate data types to ensure integrity and reduce redundancy.',
-        'Integrated modern frontends with Laravel using Inertia.js or Livewire for dynamic, SPA-like experiences.',
-        'Built responsive and accessible UIs with Tailwind CSS and component libraries such as shadcn/ui or Flux.',
-        'Handled state management, authentication with Sanctum or Passport, and real-time features where required.'
-      ]
-    }
+        'Improved application performance through caching, efficient queries, and targeted optimization work.',
+        'Designed and refined database structures to support clean relationships and reliable data handling.',
+        'Integrated backend functionality with user interfaces to deliver smooth application workflows.',
+        'Applied industry best practices to build scalable web solutions that were easier to maintain and extend.',
+      ],
+    },
   ];
 
   return (
@@ -47,7 +27,7 @@ const Experience = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           title="Professional Experience"
-          subtitle="My journey in the professional software industry."
+          subtitle="Selected professional work focused on backend optimization and full-stack delivery."
           centered
         />
 

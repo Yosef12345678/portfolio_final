@@ -9,15 +9,17 @@ const Education = () => {
       degree: 'BSc in Electrical and Computer Engineering',
       institution: 'Addis Ababa University',
       period: '03/2022 - 07/2026',
-      description: 'Focusing on core principles of electrical engineering and modern computer science applications.'
+      description:
+        'Graduated with Great Distinction in the Computer Engineering stream, with a focus on electrical engineering fundamentals and modern computing systems.',
     },
     {
       degree: 'Diploma',
       institution: 'KMU Science Shared Campus',
-      period: '2018 – 2022',
+      period: '2018 - 2021',
       location: 'Ethiopia',
-      description: 'High school graduation with a focus on science and mathematics.'
-    }
+      description:
+        'Completed four years of secondary education at KMU Secondary School and built a strong foundation in science and technology.',
+    },
   ];
 
   return (
@@ -25,7 +27,7 @@ const Education = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           title="Education"
-          subtitle="Academic background and foundations."
+          subtitle="Academic background that shaped my engineering and software journey."
           centered
         />
 
@@ -52,10 +54,11 @@ const Education = () => {
                     <span>{edu.period}</span>
                   </div>
                 </div>
-                <p className="text-blue-600 font-semibold mb-3">{edu.institution}{edu.location ? `, ${edu.location}` : ''}</p>
-                <p className="text-slate-600 text-sm leading-relaxed">
-                  {edu.description}
+                <p className="text-blue-600 font-semibold mb-3">
+                  {edu.institution}
+                  {edu.location ? `, ${edu.location}` : ''}
                 </p>
+                <p className="text-slate-600 text-sm leading-relaxed">{edu.description}</p>
               </div>
             </motion.div>
           ))}

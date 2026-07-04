@@ -16,14 +16,14 @@ const Hero = () => {
           transition={{ duration: 0.5 }}
         >
           <span className="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm font-semibold mb-6">
-            Computer Engineering Student
+            Electrical & Computer Engineer | Full-Stack Developer
           </span>
           <h1 className="text-5xl md:text-7xl font-bold text-slate-900 leading-tight mb-6">
             Hi, I'm <span className="text-blue-600">Yosef Birhanu</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-600 mb-8 max-w-xl leading-relaxed">
-            A passionate student at Addis Ababa University specializing in Electrical and Computer Engineering.
-            Focused on building efficient software solutions and ensuring quality through rigorous testing.
+            An Electrical and Computer Engineering graduate from Addis Ababa University with great distinction, building
+            practical software across full-stack applications, embedded systems, and interactive projects.
           </p>
           <div className="flex flex-wrap gap-4">
             <a

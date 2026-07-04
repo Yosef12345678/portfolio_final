@@ -6,19 +6,19 @@ import { CheckCircle2, Code, ShieldCheck, Database, Laptop, Smartphone } from 'l
 const Skills = () => {
   const skillCategories = [
     {
-      title: 'Programming & Game Dev',
+      title: 'Languages',
       icon: <Code className="text-blue-600" />,
-      skills: ['Java', 'GDScript', 'Godot 4', 'C++', 'Basic Full-stack Dev'],
+      skills: ['Java', 'Python', 'C++', 'JavaScript'],
     },
     {
-      title: 'Quality Assurance',
+      title: 'Full-Stack Development',
       icon: <ShieldCheck className="text-blue-600" />,
-      skills: ['Manual Testing', 'Functional Testing', 'Regression Testing', 'Usability Testing', 'Bug Documentation'],
+      skills: ['Spring Boot', 'React', 'Node.js', 'RESTful APIs', 'React Native', 'MySQL', 'MongoDB', 'Git', 'Docker'],
     },
     {
-      title: 'Engineering & Tools',
+      title: 'Embedded & Engineering',
       icon: <Laptop className="text-blue-600" />,
-      skills: ['Electrical Circuits', 'Microservices', 'Git/GitHub', 'Cross-browser Testing'],
+      skills: ['Embedded Systems', 'Microcomputers', 'Interfacing', 'Electrical Circuits', 'Godot 4', 'GDScript'],
     },
   ];
 
@@ -27,7 +27,7 @@ const Skills = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           title="My Skills"
-          subtitle="Technical expertise and tools I've mastered during my studies and professional internship."
+          subtitle="A mix of software, systems, and engineering skills shaped by my studies and project work."
           centered
         />
 

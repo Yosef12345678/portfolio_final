@@ -51,7 +51,7 @@ const Contact = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           title="Get In Touch"
-          subtitle="Have a project in mind or want to say hi? Feel free to reach out!"
+          subtitle="Open to collaborations, opportunities, and thoughtful conversations about engineering and software."
           centered
         />
 
@@ -64,7 +64,7 @@ const Contact = () => {
           >
             <div className="space-y-8">
               <p className="text-slate-600 text-lg">
-                I'm currently looking for new opportunities as a software engineer intern or entry-level roles. Whether you have a question or just want to connect, I'll do my best to get back to you!
+                I'm open to full-stack development, embedded systems, and engineering-focused opportunities. If you want to collaborate or just connect, feel free to reach out.
               </p>
 
               <div className="space-y-6">
