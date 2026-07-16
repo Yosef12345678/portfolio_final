@@ -86,7 +86,7 @@ const Hero = () => {
             </div>
 
             <div>
-              <div className="text-3xl font-bold text-white">10+</div>
+              <div className="text-3xl font-bold text-white">20+</div>
               <div className="text-sm text-slate-400">Projects Completed</div>
             </div>
 
