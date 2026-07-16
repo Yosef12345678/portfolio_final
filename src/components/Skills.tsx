@@ -15,7 +15,7 @@ const Skills = () => {
       title: 'Full-Stack Development',
       icon: <Globe className="text-blue-400" />,
       iconBg: 'bg-blue-500/10',
-      skills: ['Spring Boot', 'React', 'Node.js', 'RESTful APIs', 'React Native', 'MySQL', 'MongoDB', 'Git', 'Docker'],
+      skills: ['React', 'Node.js', 'RESTful APIs', 'React Native', 'MySQL', 'MongoDB', 'Git', 'Docker','PostgresSQL','Next.js','Prisma','Flutter'],
     },
     {
       title: 'Embedded & Engineering',
